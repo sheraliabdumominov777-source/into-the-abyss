@@ -1,0 +1,116 @@
+{
+ "W_HarpoonRifle": {
+  "muzzle": [
+   0,
+   0.06,
+   0.66
+  ],
+  "offHand": [
+   0,
+   -0.04,
+   0.3
+  ],
+  "kind": "harpoon",
+  "spear": [
+   0,
+   0.06,
+   0.97
+  ]
+ },
+ "W_PulsePistol": {
+  "muzzle": [
+   0,
+   0.065,
+   0.23
+  ],
+  "offHand": null,
+  "kind": "pulse",
+  "spear": null
+ },
+ "W_DiveKnife": {
+  "muzzle": [
+   0,
+   0.0,
+   0.27
+  ],
+  "offHand": null,
+  "kind": "knife",
+  "spear": null
+ },
+ "W_PulseShotgun": {
+  "muzzle": [
+   0,
+   0.055,
+   0.71
+  ],
+  "offHand": [
+   0,
+   -0.04,
+   0.36
+  ],
+  "kind": "shotgun",
+  "spear": null
+ },
+ "W_ReelHarpoon": {
+  "muzzle": [
+   0,
+   0.045,
+   1.0
+  ],
+  "offHand": [
+   0,
+   -0.01,
+   0.46
+  ],
+  "kind": "reel",
+  "spear": [
+   0,
+   0.045,
+   1.02
+  ]
+ },
+ "W_TorpedoLauncher": {
+  "muzzle": [
+   0,
+   0.12,
+   0.82
+  ],
+  "offHand": [
+   0,
+   -0.03,
+   0.32
+  ],
+  "kind": "torpedo",
+  "spear": null
+ },
+ "W_ShockGrenade": {
+  "muzzle": [
+   0,
+   0.0,
+   0.0
+  ],
+  "offHand": null,
+  "kind": "grenade",
+  "spear": null
+ },
+ "W_SonarGrenade": {
+  "muzzle": [
+   0,
+   0.0,
+   0.0
+  ],
+  "offHand": null,
+  "kind": "grenade",
+  "spear": null
+ },
+ "W_SeaMine": {
+  "muzzle": [
+   0,
+   0,
+   0
+  ],
+  "offHand": null,
+  "kind": "mine",
+  "spear": null
+ }
+}

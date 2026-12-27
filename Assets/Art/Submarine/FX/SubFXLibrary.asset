@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f31735966f57c8f43975078cf4b4074c, type: 3}
+  m_Name: SubFXLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::IntoTheAbyss.Submarine.SubFXLibrary
+  soft: {fileID: 2100000, guid: ecda4386c39c79643bf91ec17677cc32, type: 2}
+  smoke: {fileID: 2100000, guid: f602958578a7103469d415022e14ec6f, type: 2}
+  spark: {fileID: 2100000, guid: c94b586b39d0d0046959d89baf0c8f42, type: 2}
+  bubble: {fileID: 2100000, guid: 4adb0c0828f6f184bb63cf919ef019d0, type: 2}
+  crack: {fileID: 2100000, guid: e8ae9ce9d26118c4689c9c7e87a23e2b, type: 2}
+  patch: {fileID: 2100000, guid: 40f5cdd1104f1f844b70afa15240c311, type: 2}
+  hullPlate: {fileID: 2100000, guid: 4895be9f6fde4e9418f8f246efa69f07, type: 2}
+  darkMetal: {fileID: 2100000, guid: 2e2be40488e050f499dc775fef3ef1a8, type: 2}
+  steel: {fileID: 2100000, guid: 8fed4c9d0e175da41889993a1f141ba7, type: 2}
+  floodWater: {fileID: 2100000, guid: 5b5ed9110836ebc469bd9d85e2a1dd0a, type: 2}
+  snow: {fileID: 2100000, guid: 23ffb270a99a6574e86112f1e3eee25d, type: 2}

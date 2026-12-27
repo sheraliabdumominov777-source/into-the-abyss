@@ -1,0 +1,42 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity regenerates these root project files
+/*.csproj
+/*.sln
+/*.slnx
+.vs/
+
+# Relay server build output
+/Relay/bin/
+/Relay/obj/
+/RelayTests/bin/
+/RelayTests/obj/
+
+# Large trailer renders and downloaded clips
+/Trailer/
+/SaveVid_*.mp4
+
+# Blender backups and Python caches
+*.blend1
+*.blend2
+__pycache__/
+
+# Certificates, keys and local secrets
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
